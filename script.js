@@ -188,7 +188,13 @@
 
     const cardLink = triggerEl?.closest(".project-card")?.querySelector(".project-link")?.getAttribute("href");
     if (modalRepoLink) {
-      modalRepoLink.href = cardLink || "https://github.com/kirubalini-g";
+      if (cardLink) {
+        modalRepoLink.href = cardLink;
+        modalRepoLink.hidden = false;
+      } else {
+        modalRepoLink.removeAttribute("href");
+        modalRepoLink.hidden = true;
+      }
     }
 
     modalBadge.textContent = data.badge;

@@ -45,6 +45,10 @@
   box-sizing: border-box;
 }
 
+[hidden] {
+  display: none !important;
+}
+
 html {
   scroll-behavior: smooth;
   scroll-padding-top: 84px;
@@ -708,6 +712,15 @@ code {
   color: var(--accent-bright);
 }
 
+.project-link-pending {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  border: 1px dashed var(--border);
+  padding: 0.2rem 0.55rem;
+  border-radius: 999px;
+}
+
 .project-title {
   font-family: var(--font-display);
   font-size: 1.25rem;
@@ -1122,3 +1135,4 @@ code {
     grid-template-columns: 1fr;
   }
 }
+
