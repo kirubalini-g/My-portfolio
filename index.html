@@ -1,0 +1,721 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kirubalini G — Python Full Stack Developer</title>
+  <meta
+    name="description"
+    content="Portfolio of Kirubalini G, Python Full Stack Developer skilled in Django, FastAPI, REST APIs, MySQL, and Gemini AI API integration."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Top Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#hero" class="brand" aria-label="Kirubalini G Home">
+        <span class="brand-mark">&lt;KG /&gt;</span>
+        <span class="brand-name">Kirubalini G</span>
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Primary navigation">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="icon-btn"
+          id="theme-toggle"
+          aria-label="Toggle color theme"
+          title="Toggle light/dark theme"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <a href="#contact" class="btn btn-sm btn-primary nav-cta">Hire / Connect</a>
+
+        <button
+          type="button"
+          class="icon-btn mobile-menu-btn"
+          id="mobile-menu-btn"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="nav-links"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero section" id="hero">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Open to Python Full Stack &amp; AI Backend Roles</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I’m <span class="accent-text">Kirubalini G</span>.<br />
+            I build reliable full-stack apps with Python &amp; Gemini AI.
+          </h1>
+
+          <p class="hero-subtitle">
+            Python Full Stack Developer skilled in <strong>Django</strong>, <strong>FastAPI</strong>,
+            <strong>REST APIs</strong>, and <strong>MySQL</strong>—focused on clean backend architecture,
+            automated testing with <code>pytest</code>, and user-centered AI-powered web applications.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              View Projects
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M5 12h14M12 5l7 7-7 7"></path>
+              </svg>
+            </a>
+            <a
+              href="https://github.com/kirubalini-g"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-secondary"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"></path>
+              </svg>
+              GitHub (@kirubalini-g)
+            </a>
+            <button type="button" class="btn btn-ghost" id="copy-email-hero">
+              Copy Email
+            </button>
+          </div>
+
+          <div class="hero-metrics">
+            <div class="metric-item">
+              <span class="metric-value">3</span>
+              <span class="metric-label">Full-Stack Projects</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-value">7.96</span>
+              <span class="metric-label">BCA CGPA / 10</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-value">2</span>
+              <span class="metric-label">HackerRank Certs</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Code & Stack Inspector -->
+        <div class="hero-visual">
+          <div class="code-card" aria-label="Developer profile code preview">
+            <div class="code-card-top">
+              <div class="window-dots" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <div class="code-tabs" role="tablist" aria-label="Profile inspection tabs">
+                <button
+                  type="button"
+                  class="code-tab active"
+                  role="tab"
+                  aria-selected="true"
+                  data-tab="profile"
+                >
+                  profile.json
+                </button>
+                <button
+                  type="button"
+                  class="code-tab"
+                  role="tab"
+                  aria-selected="false"
+                  data-tab="fastapi"
+                >
+                  architecture.py
+                </button>
+                <button
+                  type="button"
+                  class="code-tab"
+                  role="tab"
+                  aria-selected="false"
+                  data-tab="sql"
+                >
+                  queries.sql
+                </button>
+              </div>
+            </div>
+
+            <div class="code-card-body">
+              <pre class="code-panel active" data-panel="profile"><code><span class="tok-punct">{</span>
+  <span class="tok-key">"name"</span><span class="tok-punct">:</span> <span class="tok-str">"Kirubalini G"</span><span class="tok-punct">,</span>
+  <span class="tok-key">"role"</span><span class="tok-punct">:</span> <span class="tok-str">"Python Full Stack Developer"</span><span class="tok-punct">,</span>
+  <span class="tok-key">"frameworks"</span><span class="tok-punct">:</span> <span class="tok-punct">[</span><span class="tok-str">"Django"</span><span class="tok-punct">,</span> <span class="tok-str">"FastAPI"</span><span class="tok-punct">,</span> <span class="tok-str">"React.js"</span><span class="tok-punct">],</span>
+  <span class="tok-key">"databases"</span><span class="tok-punct">:</span> <span class="tok-punct">[</span><span class="tok-str">"MySQL"</span><span class="tok-punct">,</span> <span class="tok-str">"SQLite"</span><span class="tok-punct">,</span> <span class="tok-str">"SQLAlchemy"</span><span class="tok-punct">],</span>
+  <span class="tok-key">"ai_and_auth"</span><span class="tok-punct">:</span> <span class="tok-punct">[</span><span class="tok-str">"Gemini AI API"</span><span class="tok-punct">,</span> <span class="tok-str">"JWT"</span><span class="tok-punct">,</span> <span class="tok-str">"bcrypt"</span><span class="tok-punct">],</span>
+  <span class="tok-key">"testing"</span><span class="tok-punct">:</span> <span class="tok-punct">[</span><span class="tok-str">"pytest"</span><span class="tok-punct">,</span> <span class="tok-str">"Git"</span><span class="tok-punct">,</span> <span class="tok-str">"GitHub"</span><span class="tok-punct">]</span>
+<span class="tok-punct">}</span></code></pre>
+
+              <pre class="code-panel" data-panel="fastapi"><code><span class="tok-comment"># Structured routers, services &amp; models pattern</span>
+<span class="tok-kw">from</span> fastapi <span class="tok-kw">import</span> APIRouter<span class="tok-punct">,</span> Depends
+<span class="tok-kw">from</span> app.auth <span class="tok-kw">import</span> get_current_user
+<span class="tok-kw">from</span> app.services.gemini <span class="tok-kw">import</span> score_answer
+
+router <span class="tok-op">=</span> APIRouter<span class="tok-punct">(</span>prefix<span class="tok-op">=</span><span class="tok-str">"/interviews"</span><span class="tok-punct">)</span>
+
+<span class="tok-dec">@router.post</span><span class="tok-punct">(</span><span class="tok-str">"/{session_id}/answer"</span><span class="tok-punct">)</span>
+<span class="tok-kw">def</span> <span class="tok-fn">submit_answer</span><span class="tok-punct">(</span>payload<span class="tok-punct">,</span> user<span class="tok-op">=</span>Depends<span class="tok-punct">(</span>get_current_user<span class="tok-punct">)):</span>
+    enforce_daily_limit<span class="tok-punct">(</span>user.id<span class="tok-punct">)</span>
+    <span class="tok-kw">return</span> score_answer<span class="tok-punct">(</span>payload.text<span class="tok-punct">,</span> guard_prompt_injection<span class="tok-op">=</span><span class="tok-kw">True</span><span class="tok-punct">)</span></code></pre>
+
+              <pre class="code-panel" data-panel="sql"><code><span class="tok-comment">-- Relational modeling, joins &amp; analytics</span>
+<span class="tok-kw">SELECT</span>
+    h.user_id<span class="tok-punct">,</span>
+    h.title<span class="tok-punct">,</span>
+    COUNT<span class="tok-punct">(</span>l.id<span class="tok-punct">)</span> <span class="tok-kw">AS</span> completed_days
+<span class="tok-kw">FROM</span> habits h
+<span class="tok-kw">LEFT JOIN</span> habit_logs l <span class="tok-kw">ON</span> h.id <span class="tok-op">=</span> l.habit_id
+<span class="tok-kw">WHERE</span> l.completed <span class="tok-op">=</span> <span class="tok-kw">TRUE</span>
+<span class="tok-kw">GROUP BY</span> h.user_id<span class="tok-punct">,</span> h.title<span class="tok-punct">;</span></code></pre>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">01 / Profile</span>
+          <h2 class="section-title">Engineering reliable, user-focused software</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="card about-card">
+            <h3>Professional Summary</h3>
+            <p>
+              I am a <strong>Python Full Stack Developer</strong> skilled in <strong>Django</strong>,
+              <strong>FastAPI</strong>, <strong>REST APIs</strong>, and <strong>MySQL</strong>, with hands-on
+              experience integrating the <strong>Gemini AI API</strong> into full-stack web applications.
+            </p>
+            <p>
+              I focus on clean code organization (such as separating routers, services, and models),
+              secure authentication (JWT, bcrypt, Django auth), thorough debugging, Git-based version
+              control, and automated testing with <code>pytest</code>.
+            </p>
+          </div>
+
+          <div class="card quick-facts-card">
+            <h3>Core Strengths</h3>
+            <ul class="strength-list">
+              <li>
+                <span class="strength-badge">Backend &amp; APIs</span>
+                <span>Django MVT, FastAPI REST endpoints, SQLAlchemy ORM, JWT &amp; bcrypt security</span>
+              </li>
+              <li>
+                <span class="strength-badge">AI Integration</span>
+                <span>Gemini AI API scoring, structured feedback reports, prompt-injection safeguards</span>
+              </li>
+              <li>
+                <span class="strength-badge">Data &amp; Quality</span>
+                <span>MySQL joins/subqueries/constraints, SQLite, OOP, and automated testing via pytest</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">02 / Technical Stack</span>
+          <h2 class="section-title">Skills &amp; Technologies</h2>
+          <p class="section-desc">
+            Tools and concepts I use to design, build, test, and ship full-stack web applications.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="card skill-card">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">PY</span>
+              <h3>Programming Languages</h3>
+            </div>
+            <div class="tag-group">
+              <span class="tag tag-highlight">Python</span>
+              <span class="tag">JavaScript (Project UI)</span>
+              <span class="tag">SQL</span>
+            </div>
+          </article>
+
+          <article class="card skill-card">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">WEB</span>
+              <h3>Web Development</h3>
+            </div>
+            <div class="tag-group">
+              <span class="tag tag-highlight">Django (MVT, URL Routing, Templates, CRUD)</span>
+              <span class="tag tag-highlight">FastAPI</span>
+              <span class="tag">HTML5</span>
+              <span class="tag">CSS3 (Flexbox, Grid, Responsive, Media Queries, Forms, Tables)</span>
+              <span class="tag">React.js (Components, Props, State, Hooks)</span>
+            </div>
+          </article>
+
+          <article class="card skill-card">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">DB</span>
+              <h3>Databases &amp; ORM</h3>
+            </div>
+            <div class="tag-group">
+              <span class="tag tag-highlight">MySQL (Joins, Subqueries, Constraints, Aggregates, CRUD)</span>
+              <span class="tag">SQLite</span>
+              <span class="tag">SQLAlchemy</span>
+            </div>
+          </article>
+
+          <article class="card skill-card">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">API</span>
+              <h3>API &amp; AI Integration</h3>
+            </div>
+            <div class="tag-group">
+              <span class="tag tag-highlight">REST APIs</span>
+              <span class="tag tag-highlight">Gemini AI API</span>
+              <span class="tag">JWT Authentication</span>
+            </div>
+          </article>
+
+          <article class="card skill-card">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">OOP</span>
+              <h3>Core Concepts</h3>
+            </div>
+            <div class="tag-group">
+              <span class="tag">Object-Oriented Programming (OOP)</span>
+              <span class="tag">File Handling</span>
+              <span class="tag">Exception Handling</span>
+              <span class="tag">Modular Design</span>
+            </div>
+          </article>
+
+          <article class="card skill-card">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">QA</span>
+              <h3>Version Control &amp; Testing</h3>
+            </div>
+            <div class="tag-group">
+              <span class="tag">Git</span>
+              <span class="tag">GitHub</span>
+              <span class="tag tag-highlight">pytest</span>
+              <span class="tag">Debugging</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header projects-header">
+          <div>
+            <span class="section-eyebrow">03 / Featured Work</span>
+            <h2 class="section-title">Full-Stack &amp; AI Projects</h2>
+          </div>
+
+          <div class="filter-bar" role="group" aria-label="Filter projects by technology">
+            <button type="button" class="filter-btn active" data-filter="all">All (3)</button>
+            <button type="button" class="filter-btn" data-filter="ai">Gemini AI</button>
+            <button type="button" class="filter-btn" data-filter="fastapi">FastAPI</button>
+            <button type="button" class="filter-btn" data-filter="django">Django</button>
+          </div>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article class="card project-card" data-categories="ai fastapi">
+            <div class="project-top">
+              <span class="project-badge">Featured • AI + FastAPI</span>
+              <div class="project-links">
+                <!-- Replace href below with your AI Interviewer repository or live demo URL -->
+                <a
+                  href="https://github.com/kirubalini-g"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="project-link"
+                  aria-label="View AI Interviewer on GitHub"
+                >
+                  GitHub ↗
+                </a>
+              </div>
+            </div>
+            <h3 class="project-title">AI Interviewer</h3>
+            <p class="project-summary">
+              Full-stack AI mock-interview platform where candidates upload a resume (PDF or text) and a
+              job description, then answer role-specific questions one at a time with instant scoring.
+            </p>
+            <ul class="project-highlights">
+              <li>Secure JWT authentication with <code>bcrypt</code> hashing, per-user data isolation, and daily usage limits.</li>
+              <li>Gemini AI API integration scoring answers 1–5 with feedback, final report generation, and prompt-injection safeguards.</li>
+              <li>Cleanly separated backend into routers, services, and models with automated <code>pytest</code> test coverage.</li>
+            </ul>
+            <div class="project-footer">
+              <div class="tag-group compact">
+                <span class="tag">Python</span>
+                <span class="tag">FastAPI</span>
+                <span class="tag">SQLAlchemy</span>
+                <span class="tag">SQLite</span>
+                <span class="tag">JavaScript</span>
+                <span class="tag">Gemini AI API</span>
+                <span class="tag">pytest</span>
+              </div>
+              <button type="button" class="btn-text project-detail-btn" data-project="ai-interviewer">
+                Inspect Architecture →
+              </button>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="card project-card" data-categories="ai django">
+            <div class="project-top">
+              <span class="project-badge">AI + Django</span>
+              <div class="project-links">
+                <!-- Replace href below with your Habit Tracker repository or live demo URL -->
+                <a
+                  href="https://github.com/kirubalini-g"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="project-link"
+                  aria-label="View AI-Powered Focus and Habit Tracker on GitHub"
+                >
+                  GitHub ↗
+                </a>
+              </div>
+            </div>
+            <h3 class="project-title">AI-Powered Focus &amp; Habit Tracker</h3>
+            <p class="project-summary">
+              Full-stack habit-tracking web application built with Django and SQLite featuring user
+              authentication, streak analytics, and AI-generated weekly coaching insights.
+            </p>
+            <ul class="project-highlights">
+              <li>Implemented habit management, progress tracking, streak calculation, and dashboard analytics.</li>
+              <li>Integrated Gemini AI API to generate personalized weekly habit reviews and recommendations.</li>
+              <li>Secured user accounts and personal habit histories using Django authentication.</li>
+            </ul>
+            <div class="project-footer">
+              <div class="tag-group compact">
+                <span class="tag">Python</span>
+                <span class="tag">Django</span>
+                <span class="tag">SQLite</span>
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+                <span class="tag">JavaScript</span>
+                <span class="tag">Gemini AI API</span>
+              </div>
+              <button type="button" class="btn-text project-detail-btn" data-project="habit-tracker">
+                Inspect Architecture →
+              </button>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="card project-card" data-categories="django">
+            <div class="project-top">
+              <span class="project-badge">Django • Full CRUD</span>
+              <div class="project-links">
+                <!-- Replace href below with your Employee Management System repository or live demo URL -->
+                <a
+                  href="https://github.com/kirubalini-g"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="project-link"
+                  aria-label="View Employee Management System on GitHub"
+                >
+                  GitHub ↗
+                </a>
+              </div>
+            </div>
+            <h3 class="project-title">Employee Management System</h3>
+            <p class="project-summary">
+              Full-stack employee record platform with secure login authentication, structured SQL
+              database integration, and complete Create, Read, Update, and Delete workflows.
+            </p>
+            <ul class="project-highlights">
+              <li>Built secure login authentication and full CRUD record management in Django.</li>
+              <li>Applied OOP concepts and structured database integration to manage employee data cleanly.</li>
+              <li>Conducted thorough testing and debugging for application reliability and data accuracy.</li>
+            </ul>
+            <div class="project-footer">
+              <div class="tag-group compact">
+                <span class="tag">Python</span>
+                <span class="tag">Django</span>
+                <span class="tag">SQL</span>
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+              </div>
+              <button type="button" class="btn-text project-detail-btn" data-project="employee-ms">
+                Inspect Architecture →
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="section section-alt" id="experience">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">04 / Experience</span>
+          <h2 class="section-title">Internship Experience</h2>
+        </div>
+
+        <div class="timeline">
+          <article class="card timeline-card">
+            <div class="timeline-head">
+              <div>
+                <h3>Python Full Stack Development Trainee</h3>
+                <p class="timeline-org">Besant Technologies</p>
+              </div>
+              <span class="timeline-date">Oct 2025 – May 2026</span>
+            </div>
+            <ul class="timeline-list">
+              <li>
+                Completed comprehensive training in Python Full Stack Development covering Python,
+                Django, SQL, HTML, CSS, and relational database integration.
+              </li>
+              <li>
+                Built and tested web applications implementing full CRUD operations and secure user
+                authentication features.
+              </li>
+              <li>
+                Applied object-oriented programming and systematic debugging practices to deliver
+                functional, scalable modules.
+              </li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & Certifications Section -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">05 / Credentials</span>
+          <h2 class="section-title">Education &amp; Certifications</h2>
+        </div>
+
+        <div class="credentials-grid">
+          <div class="card credential-block">
+            <h3>Education</h3>
+            <div class="edu-list">
+              <div class="edu-item">
+                <div class="edu-top">
+                  <strong>Bachelor of Computer Applications (BCA)</strong>
+                  <span class="edu-year">2022 – 2025</span>
+                </div>
+                <p class="edu-school">
+                  Dhanalakshmi Srinivasan College of Arts and Science for Women (Autonomous), Perambalur
+                </p>
+                <span class="edu-score">CGPA: 7.96 / 10</span>
+              </div>
+
+              <div class="edu-item">
+                <div class="edu-top">
+                  <strong>HSC (12th Grade)</strong>
+                  <span class="edu-year">2021 – 2022</span>
+                </div>
+                <span class="edu-score">Score: 93%</span>
+              </div>
+
+              <div class="edu-item">
+                <div class="edu-top">
+                  <strong>SSLC (10th Grade)</strong>
+                  <span class="edu-year">2019 – 2020</span>
+                </div>
+                <span class="edu-score">Score: 92%</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="card credential-block">
+            <h3>Certifications</h3>
+            <div class="cert-list">
+              <article class="cert-item">
+                <div class="cert-badge">HackerRank</div>
+                <h4>Python (Basic)</h4>
+                <p>
+                  Validated proficiency in Python fundamentals, Object-Oriented Programming, functions,
+                  and algorithmic problem solving.
+                </p>
+              </article>
+
+              <article class="cert-item">
+                <div class="cert-badge">HackerRank</div>
+                <h4>SQL (Basic)</h4>
+                <p>
+                  Validated skills in SQL queries, joins, aggregations, subqueries, and core relational
+                  database concepts.
+                </p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section section-alt" id="contact">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">06 / Get In Touch</span>
+          <h2 class="section-title">Let’s build something together</h2>
+          <p class="section-desc">
+            Looking for a Python Full Stack Developer? Reach out via email, phone, or GitHub.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="card contact-info-card">
+            <h3>Direct Contact</h3>
+            <div class="contact-items">
+              <div class="contact-row">
+                <span class="contact-label">Email</span>
+                <div class="contact-value-row">
+                  <a href="mailto:kirubalinig784@gmail.com">kirubalinig784@gmail.com</a>
+                  <button type="button" class="copy-chip" data-copy="kirubalinig784@gmail.com">Copy</button>
+                </div>
+              </div>
+
+              <div class="contact-row">
+                <span class="contact-label">Phone</span>
+                <div class="contact-value-row">
+                  <a href="tel:+919360045778">+91 93600 45778</a>
+                  <button type="button" class="copy-chip" data-copy="+91 93600 45778">Copy</button>
+                </div>
+              </div>
+
+              <div class="contact-row">
+                <span class="contact-label">GitHub</span>
+                <div class="contact-value-row">
+                  <a href="https://github.com/kirubalini-g" target="_blank" rel="noopener noreferrer">
+                    github.com/kirubalini-g
+                  </a>
+                </div>
+              </div>
+
+              <div class="contact-row">
+                <span class="contact-label">LinkedIn</span>
+                <div class="contact-value-row">
+                  <a
+                    href="https://www.linkedin.com/search/results/all/?keywords=Kirubalini%20G"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Kirubalini G (LinkedIn)
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <form class="card contact-form" id="contact-form" novalidate>
+            <h3>Send a Quick Message</h3>
+            <div class="form-row">
+              <label for="sender-name">Your Name</label>
+              <input type="text" id="sender-name" name="name" placeholder="Recruiter or Hiring Manager" required />
+            </div>
+            <div class="form-row">
+              <label for="sender-email">Your Email</label>
+              <input type="email" id="sender-email" name="email" placeholder="you@company.com" required />
+            </div>
+            <div class="form-row">
+              <label for="sender-message">Message</label>
+              <textarea
+                id="sender-message"
+                name="message"
+                rows="4"
+                placeholder="Tell me about the role or project..."
+                required
+              ></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary full-width">Open Email Draft</button>
+            <p class="form-note" id="form-feedback" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Kirubalini G · Python Full Stack Developer</p>
+      <div class="footer-links">
+        <a href="#hero">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Architecture Modal -->
+  <div class="modal-backdrop" id="project-modal" hidden aria-hidden="true">
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="modal-head">
+        <div>
+          <span class="project-badge" id="modal-badge">Project</span>
+          <h3 id="modal-title">Project Details</h3>
+        </div>
+        <button type="button" class="icon-btn" id="modal-close" aria-label="Close modal">✕</button>
+      </div>
+      <div class="modal-body" id="modal-body"></div>
+      <div class="modal-foot">
+        <a
+          href="https://github.com/kirubalini-g"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-primary"
+          id="modal-repo-link"
+        >
+          View Project Link ↗
+        </a>
+        <button type="button" class="btn btn-secondary" id="modal-dismiss">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
