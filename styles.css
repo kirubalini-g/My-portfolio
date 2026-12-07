@@ -957,10 +957,17 @@ code {
 }
 
 .form-note {
-  margin: 0.75rem 0 0;
+  margin: 0.85rem 0 0;
   min-height: 1.2em;
   font-size: 0.86rem;
   color: var(--accent-bright);
+}
+
+.form-fallback-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  margin-top: 0.65rem;
 }
 
 /* Footer */

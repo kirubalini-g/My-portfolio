@@ -119,10 +119,6 @@
     }
   }
 
-  document.getElementById("copy-email-hero")?.addEventListener("click", () => {
-    copyText("kirubalinig784@gmail.com", "email");
-  });
-
   document.querySelectorAll(".copy-chip").forEach((btn) => {
     btn.addEventListener("click", () => {
       const val = btn.getAttribute("data-copy");
@@ -229,7 +225,7 @@
     }
   });
 
-  // Contact form mailto draft
+  // Contact form mailto draft with mobile-friendly fallback controls
   const contactForm = document.getElementById("contact-form");
   const formFeedback = document.getElementById("form-feedback");
 
@@ -245,10 +241,38 @@
     }
 
     const subject = encodeURIComponent(`Portfolio Inquiry from ${name}`);
-    const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\n${message}`);
+    const plainBody = `Name: ${name}\nEmail: ${email}\n\n${message}`;
+    const mailtoUrl = `mailto:kirubalinig784@gmail.com?subject=${subject}&body=${encodeURIComponent(plainBody)}`;
+
     if (formFeedback) {
-      formFeedback.textContent = "Opening your email client with the drafted message...";
+      formFeedback.innerHTML = "";
+      const info = document.createElement("span");
+      info.textContent = "Draft ready. If your email app did not open automatically:";
+
+      const actions = document.createElement("div");
+      actions.className = "form-fallback-actions";
+
+      const openLink = document.createElement("a");
+      openLink.href = mailtoUrl;
+      openLink.className = "btn btn-sm btn-secondary";
+      openLink.textContent = "Tap to Open Email App";
+
+      const copyBtn = document.createElement("button");
+      copyBtn.type = "button";
+      copyBtn.className = "btn btn-sm btn-ghost";
+      copyBtn.textContent = "Copy Message";
+      copyBtn.addEventListener("click", () => copyText(plainBody, "message"));
+
+      actions.append(openLink, copyBtn);
+      formFeedback.append(info, actions);
     }
-    window.location.href = `mailto:kirubalinig784@gmail.com?subject=${subject}&body=${body}`;
+
+    const tempLink = document.createElement("a");
+    tempLink.href = mailtoUrl;
+    tempLink.style.display = "none";
+    document.body.appendChild(tempLink);
+    tempLink.click();
+    tempLink.remove();
   });
 })();
+
